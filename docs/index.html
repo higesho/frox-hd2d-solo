@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FroxComposband HD 単体版</title>
+<meta name="description" content="英語のローグライク RPG FroxComposband を日本語にし、町・荒野・ダンジョンをポリゴンの立体で描く画面で遊べる非公式の派生版（Windows）。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FroxComposband HD 単体版">
+<meta property="og:description" content="英語のローグライク RPG FroxComposband を日本語にし、町・荒野・ダンジョンをポリゴンの立体で描く画面で遊べる非公式の派生版（Windows）。">
+<meta property="og:url" content="https://higesho.github.io/frox-hd2d-solo/">
+<meta property="og:image" content="https://higesho.github.io/frox-hd2d-solo/img/outpost.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">FroxComposband HD standalone edition</p>
+<h1>FroxComposband HD 単体版</h1>
+<p class="tag">英語のローグライク RPG「FroxComposband」を日本語にし、町・荒野・ダンジョンをポリゴンの立体で描く画面で遊べるようにした、非公式の派生版です。
+メッセージ・アイテム・怪物・呪文の名前と説明、ヘルプまで日本語にしています。
+13 本のゲームを同じ画面で遊べる<a href="https://higesho.github.io/">変愚蛮怒HD</a>から FroxComposband だけを取り出し、見た目をボクセルからポリゴンへ作り直しました。
+曲と効果音は変愚蛮怒のものを、場面に合わせて鳴らします。Windows 版です。</p>
+<p><a class="dl" href="https://github.com/higesho/frox-hd2d-solo/releases/latest/download/FroxHD-solo-win.zip">Windows 版をダウンロード</a>
+<a class="dl sub" href="https://github.com/higesho/frox-hd2d-solo/releases/latest">ソースと更新内容（GitHub）</a></p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>FroxComposband は、変愚蛮怒の流れをくむ PosChengband・FrogComposband から生まれた英語のローグライク RPG です。
+種族・職業・魔法の領域・怪物への変身など、選べるものが非常に多く、7 つの町と 40 を超えるダンジョンを巡って最後の敵を目指します。</p>
+<p>この単体版では、7 つの町の家並み、荒野、ダンジョンを立体で描き、昼と夜、天候、窓の明かりや松明の光が変わります。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots">
+  <figure><img src="img/outpost.jpg" alt="辺境の地の町の通りと店の並びを見下ろす画面" loading="lazy"><figcaption>辺境の地（昼）</figcaption></figure>
+  <figure><img src="img/night.jpg" alt="夜の辺境の地。家の窓に明かりがともっている" loading="lazy"><figcaption>辺境の地（夜）</figcaption></figure>
+  <figure><img src="img/inventory.jpg" alt="日本語の持ち物の一覧と、アイテムの説明" loading="lazy"><figcaption>持ち物の一覧</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>動かし方</h2>
+<ol>
+<li>ダウンロードした <code>FroxHD-solo-win.zip</code> を右クリックして「プロパティ」を開き、全般タブのいちばん下にある「許可する」にチェックを入れて OK を押します（展開した後だと、中のファイルが 1 つずつ止められることがあります）。</li>
+<li>zip を展開し、中の <code>HengbandHd2d.exe</code> を起動します（画面の部分を変愚蛮怒HD と共有しているので、この名前です）。</li>
+<li>FroxComposband の最初のメニューで「新しく始める」か「セーブデータを読み込む」を選びます。</li>
+</ol>
+<p>要るもの: 64 ビットの Windows と、OpenGL 4.6 が使えるグラフィックス（目安は GeForce GTX 1080 Ti 相当以上）。
+Microsoft Visual C++ 再頒布可能パッケージ（x64）が入っていないと、ウィンドウが出る前に終了します。
+画質は機能メニュー（F10）で高・中・低の 3 段から選べます。</p>
+<p>セーブデータは展開したフォルダの <code>frox\lib\save</code> に書かれます。<code>cores</code> フォルダの中の exe は画面側から起動される物で、直接起動しても動きません。</p>
+
+<h2>更新履歴</h2>
+<ul>
+<li>2026-11-29 … 最初の公開。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳、不具合に気づいたら、<a href="https://github.com/higesho/frox-hd2d-solo/issues">GitHub の Issues</a> で教えてください。
+非公式の派生版なので、FroxComposband の公式のリポジトリには報告しないでください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>FroxComposband と、その元になった FrogComposband・PosChengband・Hengband・ZAngband・Angband・Moria の作者と貢献者の皆さんに感謝します。</li>
+<li>ライセンスは Moria/Angband 使用許諾です。zip の中の <code>LICENSE</code>・<code>THIRD-PARTY-NOTICES.txt</code>・<code>licenses</code> フォルダをご覧ください。</li>
+<li>曲と効果音は変愚蛮怒の配布物のものです。</li>
+<li>町・荒野・ダンジョンの材質の画像の一部は <a href="https://polyhaven.com/">Poly Haven</a> の素材（CC0）を縮めて使っています。</li>
+<li>このソフトの使用は自己責任でお願いします。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式の派生版・ファン翻訳です。FroxComposband の作者とは関係ありません。</p>
+  <p>FroxComposband は FroxComposband の作者と、その元になった作品の作者の作品です。</p>
+</div></footer>
+</body>
+</html>
